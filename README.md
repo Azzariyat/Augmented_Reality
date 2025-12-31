@@ -1,48 +1,34 @@
-# Augmented Reality
+# Augmented Reality – Pengenalan Dunia Binatang
 
-"ar.py" is a python program that uses OpenCV to render .obj files on Aruco markers. For an in-depth explanation, check out my [blog tutorial](https://medium.com/swlh/augmented-reality-diy-3fc138274561).
+Proyek ini merupakan tugas Ujian Akhir Semester mata kuliah **Visi Komputer** yang mengembangkan media pembelajaran interaktif berbasis **Augmented Reality (AR)** untuk mengenalkan dunia binatang kepada anak usia dini.
 
-<!-- ![Demo](https://user-images.githubusercontent.com/31953115/121981314-0b712c00-cdab-11eb-98d4-decf737824ea.gif) -->
+## 📌 Deskripsi Proyek
+Aplikasi memanfaatkan kamera (webcam) untuk mendeteksi marker (kartu) dan menampilkan objek hewan 3D secara **real-time** menggunakan teknologi Augmented Reality.  
+Fokus utama proyek ini adalah:
+- Marker-based tracking
+- Visualisasi objek 3D
+- Integrasi AR secara real-time
+- Edukasi interaktif untuk anak usia dini
 
-<p align = "center">
-  <img src="https://user-images.githubusercontent.com/31953115/121981314-0b712c00-cdab-11eb-98d4-decf737824ea.gif" alt="animated" />
-</p>
+## 🎯 Tujuan
+- Menerapkan konsep visi komputer dalam sistem Augmented Reality  
+- Mengimplementasikan marker tracking menggunakan OpenCV  
+- Menampilkan objek 3D secara real-time  
+- Menyediakan media pembelajaran yang menarik dan interaktif  
 
+## ✅ Manfaat
+- Membantu anak mengenal dunia binatang secara visual dan interaktif  
+- Meningkatkan minat belajar melalui teknologi AR  
+- Sebagai media pembelajaran alternatif berbasis teknologi modern  
+- Menjadi studi kasus penerapan visi komputer dan AR  
 
-## Dependencies
+## ⚙️ Teknologi yang Digunakan
+- Python
+- OpenCV (opencv-contrib-python)
+- ArUco Marker
+- Webcam
 
-It uses OpenCV(3.4.2) and Numpy(1.17.2). The python version is 3.7.5
-
-Before installing the dependencies, it is recommended to create a virual environment to prevent confilcts with the existing environment. Using conda, 
-
-```bash
-conda create -n augmented_reality python=3.7.5
-conda activate augmented_reality
-``` 
-
-To install the dependencies - 
-```bash
-pip install -r requirements.txt
-```
-
-## Usage
-For the main program - 
-
-```bash
-python ar.py
-```
-It is recommended to print the aruco marker(data/m1.pdf) on a piece of paper. Alternatively, the program should work (but inferiorly) with the marker open on your phone. The white margin around the marker boundary is required for boundary detection. Keeping the marker flat (for example, by sticking it to a piece of cardboard) further helps in detecting the marker. 
-
-For a faster version which uses the Lucas-Kanade method for tracking - 
-```bash
-python ar_with_tracking.py
-```
-
-(Optional) For camera calibration alter the path mentioned in the file and run - 
-
-```bash
-python camera_calib.py 
-```
-
-Refer to the blog for all the details about camera calibration. 
-
+## ▶️ Cara Menjalankan Program
+1. Clone repository ini:
+   ```bash
+   git clone https://github.com/Azzariyat/Augmented_Reality.git
